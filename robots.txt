@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inssemsegredo.com.br/sitemap.xml
