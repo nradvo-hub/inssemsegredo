@@ -1,0 +1,28 @@
+# INSS Sem Segredo
+
+> Site brasileiro de conteúdo informativo sobre Previdência Social (INSS), em linguagem simples, com fontes oficiais e jurisprudência verificada. Autor: Giordhan Nogueira Reis, advogado (OAB/BA 26.498), Porto Seguro/BA. Todo o conteúdo é informativo e não substitui a análise de um caso concreto por um profissional.
+
+## Artigos
+
+- [Aposentadoria por idade](https://inssemsegredo.com.br/aposentadoria-por-idade.html): requisitos atuais, regras de transição de quem contribuía antes da reforma de 2019, trabalhador rural, cálculo do valor e passo a passo do pedido.
+- [Benefício por incapacidade](https://inssemsegredo.com.br/beneficio-por-incapacidade.html): diferença entre incapacidade temporária e permanente, requisitos, carência de 12 contribuições, como funciona a perícia médica e o que fazer em caso de negativa.
+- [BPC/LOAS](https://inssemsegredo.com.br/bpc-loas.html): benefício assistencial de um salário mínimo para idosos (65+) e pessoas com deficiência; critério de renda familiar inferior a 1/4 do salário mínimo por pessoa; CadÚnico obrigatório; diferenças para a aposentadoria.
+- [Calendário de pagamentos do INSS](https://inssemsegredo.com.br/calendario-de-pagamentos.html): como descobrir o dia de pagamento pelo número do benefício, os dois grupos do calendário e onde conferir as datas oficiais.
+- [Golpes contra aposentados](https://inssemsegredo.com.br/golpes-inss.html): os cinco golpes mais comuns (consignado não contratado, falso funcionário do INSS, revisão milagrosa, falso precatório e golpe do cartão), sinais de alerta e o que fazer se for vítima.
+- [Meu INSS: como usar](https://inssemsegredo.com.br/meu-inss-como-usar.html): acesso com a conta gov.br, serviços mais usados, conferência do CNIS, erros comuns e atendimento pelo telefone 135 para quem não tem internet.
+- [Prova de vida do INSS](https://inssemsegredo.com.br/prova-de-vida.html): como funciona o cruzamento de dados do governo, quando é preciso agir, como consultar a situação no Meu INSS e cuidados contra golpes.
+- [Revisão de benefício](https://inssemsegredo.com.br/revisao-de-beneficio.html): quando cabe revisão, o prazo de decadência de 10 anos (art. 103 da Lei nº 8.213/1991), o risco de a revisão diminuir o benefício, documentos e como pedir.
+
+## Institucional
+
+- [Sobre](https://inssemsegredo.com.br/sobre.html): quem faz o site e com qual qualificação.
+- [Política Editorial](https://inssemsegredo.com.br/politica-editorial.html): como o conteúdo é produzido e verificado — só fontes oficiais, jurisprudência conferida nos sites dos tribunais (STF, STJ e TNU), autoria identificada e política de correções.
+- [Contato](https://inssemsegredo.com.br/contato.html)
+- [Política de Privacidade](https://inssemsegredo.com.br/politica-de-privacidade.html)
+- [Termos de Uso](https://inssemsegredo.com.br/termos-de-uso.html)
+
+## Fontes usadas pelo site
+
+- Portal gov.br / INSS (serviços e regras de benefícios)
+- Lei nº 8.213/1991 (Lei de Benefícios) e Lei nº 8.742/1993 (LOAS), no Planalto
+- Supremo Tribunal Federal (temas de repercussão geral), Superior Tribunal de Justiça (temas repetitivos) e Turma Nacional de Uniformização (súmulas), nos sites oficiais dos tribunais

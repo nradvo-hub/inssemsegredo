@@ -221,3 +221,8 @@ footer.site-footer {
 .leia-tambem h2 { font-size: 1.15rem; margin: 0 0 10px; }
 .leia-tambem ul { margin: 0; padding-left: 18px; }
 .leia-tambem li { margin: 6px 0; }
+
+.faq { margin-top: 30px; }
+.faq-item { border-bottom: 1px solid #e3e8f0; padding: 12px 0; }
+.faq-item h3 { font-size: 1.05rem; margin: 0 0 6px; }
+.faq-item p { margin: 0; }
