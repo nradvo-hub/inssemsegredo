@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de contribuição ao INSS 2027: calcule sua guia (GPS)</title>
+<meta name="description" content="Calcule quanto você pagaria de INSS em 2027 como autônomo, facultativo, baixa renda ou MEI: valor da guia, código GPS e vencimento, com a tabela oficial de 2027.">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7232482906554355"
+crossorigin="anonymous"></script>
+<link rel="canonical" href="https://inssemsegredo.com.br/simulador-contribuicao-2027.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSS Sem Segredo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Simulador de contribuição ao INSS 2027: calcule sua guia (GPS)">
+<meta property="og:description" content="Calcule o valor da sua guia do INSS em 2027 pelo seu plano: 20%, 11% ou 5%, com código GPS e vencimento.">
+<meta property="og:url" content="https://inssemsegredo.com.br/simulador-contribuicao-2027.html">
+<meta property="og:image" content="https://inssemsegredo.com.br/img/contribuicao-inss-2027.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://inssemsegredo.com.br/img/contribuicao-inss-2027.webp">
+<meta name="twitter:title" content="Simulador de contribuição ao INSS 2027">
+<meta name="twitter:description" content="Calcule o valor da sua guia do INSS em 2027 pelo seu plano: 20%, 11% ou 5%, com código GPS e vencimento.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Simulador de contribuição ao INSS 2027","description":"Ferramenta informativa para calcular o valor da guia de contribuição ao INSS em 2027 (planos de 20%, 11% e 5%), com código GPS e vencimento.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Giordhan Nogueira Reis","jobTitle":"Advogado","description":"Advogado previdenciário, OAB/BA 26.498, Porto Seguro/BA"},"publisher":{"@type":"Organization","name":"INSS Sem Segredo","url":"https://inssemsegredo.com.br/"}}
+</script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<div>
+<a class="logo" href="index.html">INSS <span>Sem Segredo</span></a>
+<div class="tagline">Previdência explicada em linguagem simples</div>
+</div>
+</div>
+<nav class="main-nav">
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="index.html#artigos">Artigos</a></li>
+<li><a href="index.html#temas">Temas</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<article class="post">
+<h1>Simulador de contribuição ao INSS em 2027: calcule o valor da sua guia</h1>
+<p class="byline">Por <strong>Giordhan Nogueira Reis</strong>, advogado (OAB/BA 26.498) · Publicado em 29 de dezembro de 2026 · Ferramenta informativa com os valores oficiais de 2027</p>
+<p class="post-meta">Tema: Contribuições · Os valores usam o salário mínimo de 2027 (R$ 1.743,00) e a tabela explicada no artigo completo</p>
+
+<p>Quem paga o INSS por conta própria — autônomo, facultativo, dona de casa de baixa renda ou MEI — precisa saber três coisas antes de emitir a guia: <strong>quanto pagar, com qual código e até que dia</strong>. Este simulador responde as três em segundos, com os valores oficiais de 2027. Ele não pede nenhum dado pessoal: o cálculo acontece no seu próprio navegador.</p>
+
+<h2>Calcule agora</h2>
+<form id="sim" onsubmit="return false" style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:18px;margin:16px 0">
+<label for="plano" style="display:block;font-weight:700;margin-bottom:6px">1. Qual é o seu plano?</label>
+<select id="plano" style="width:100%;padding:10px;margin-bottom:14px;font-size:1rem">
+<option value="ci20">Contribuinte individual (autônomo) — plano normal, 20%</option>
+<option value="fac20">Facultativo — plano normal, 20%</option>
+<option value="ci11">Contribuinte individual — plano simplificado, 11%</option>
+<option value="fac11">Facultativo — plano simplificado, 11%</option>
+<option value="baixa5">Facultativo de baixa renda (dona/dono de casa) — 5%</option>
+<option value="mei5">MEI — 5%, dentro do DAS</option>
+</select>
+<label for="salario" style="display:block;font-weight:700;margin-bottom:6px">2. Sobre qual valor você contribui (salário de contribuição)?</label>
+<input id="salario" type="number" min="1743" step="0.01" value="1743" style="width:100%;padding:10px;margin-bottom:6px;font-size:1rem">
+<p id="aviso-salario" style="margin:4px 0 10px;font-size:.92rem;color:#8a5a00"></p>
+<button type="button" onclick="calcular()" style="background:#0A2463;color:#fff;border:0;border-radius:8px;padding:12px 22px;font-size:1rem;font-weight:700;cursor:pointer">Calcular minha guia</button>
+<div id="resultado" style="margin-top:16px;font-size:1.05rem;line-height:1.55"></div>
+</form>
+<script>
+function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}
+function calcular(){
+  var p=document.getElementById('plano').value;
+  var sal=parseFloat(document.getElementById('salario').value)||0;
+  var aviso=document.getElementById('aviso-salario');
+  var planos={
+    ci20:{taxa:0.20,gps:'1007',nome:'Contribuinte individual — plano normal (20%)'},
+    fac20:{taxa:0.20,gps:'1406',nome:'Facultativo — plano normal (20%)'},
+    ci11:{taxa:0.11,gps:'1163',nome:'Contribuinte individual — plano simplificado (11%)'},
+    fac11:{taxa:0.11,gps:'1473',nome:'Facultativo — plano simplificado (11%)'},
+    baixa5:{taxa:0.05,gps:'1929',nome:'Facultativo de baixa renda (5%)',fixo:true},
+    mei5:{taxa:0.05,gps:null,nome:'MEI (5%, dentro do DAS)',fixo:true}
+  };
+  var pl=planos[p];
+  aviso.textContent='';
+  if(pl.fixo){ sal=1743; if(document.getElementById('salario').value!=1743){aviso.textContent='Neste plano a contribuição é sempre sobre o salário mínimo, por isso o cálculo usou R$ 1.743,00.';} }
+  else if(sal<1743){ aviso.textContent='O menor salário de contribuição é o salário mínimo. O cálculo usou R$ 1.743,00.'; sal=1743; }
+  var valor=Math.round(sal*pl.taxa*100)/100;
+  var anual=Math.round(valor*12*100)/100;
+  var html='<strong>Resultado da simulação</strong><br>';
+  html+='Plano: '+pl.nome+'<br>';
+  html+='Valor da guia mensal: <strong style="font-size:1.25rem">'+brl(valor)+'</strong><br>';
+  html+='Em 12 meses: '+brl(anual)+'<br>';
+  if(pl.gps){ html+='Código GPS: <strong>'+pl.gps+'</strong><br>'; html+='Vencimento: dia 15 do mês seguinte ao da competência (se cair em fim de semana ou feriado, o vencimento passa para o próximo dia útil).'; }
+  else { html+='O MEI não usa GPS: o valor do INSS entra no DAS mensal, junto com os valores fixos de ICMS e/ou ISS da atividade.'; }
+  document.getElementById('resultado').innerHTML=html;
+}
+</script>
+
+<h2>Como o cálculo funciona</h2>
+<p>A contribuição de quem paga por conta própria é um percentual do salário de contribuição — o valor sobre o qual você escolhe contribuir, entre o salário mínimo e o teto do INSS. Em 2027, o salário mínimo é de <strong>R$ 1.743,00</strong> (Decreto nº 13.219/2026), por isso os valores sobre o mínimo são:</p>
+<table>
+<tr><th>Plano</th><th>Percentual</th><th>Valor sobre o mínimo em 2027</th><th>Código GPS</th></tr>
+<tr><td>Normal — contribuinte individual</td><td>20%</td><td>R$ 348,60</td><td>1007</td></tr>
+<tr><td>Normal — facultativo</td><td>20%</td><td>R$ 348,60</td><td>1406</td></tr>
+<tr><td>Simplificado — contribuinte individual</td><td>11%</td><td>R$ 191,73</td><td>1163</td></tr>
+<tr><td>Simplificado — facultativo</td><td>11%</td><td>R$ 191,73</td><td>1473</td></tr>
+<tr><td>Baixa renda — facultativo</td><td>5%</td><td>R$ 87,15</td><td>1929</td></tr>
+<tr><td>MEI</td><td>5%</td><td>R$ 87,15 (só a parte do INSS)</td><td>Sem GPS: no DAS</td></tr>
+</table>
+<p><strong>Atenção ao teto:</strong> se o salário de contribuição passar do teto do INSS, a contribuição é calculada sobre o teto, e não sobre o valor maior. O teto de 2027 será publicado por portaria em janeiro de 2027, depois do fechamento da inflação de 2026 — até lá, não use valores de teto divulgados como estimativa. A explicação completa está no artigo <a href="contribuicao-inss-2027.html">Contribuição ao INSS em 2027: valores e códigos GPS</a>.</p>
+
+<h2>Plano de 11% ou de 20%? A escolha muda a sua aposentadoria</h2>
+<p>O plano simplificado (11%) é mais barato, mas é uma opção pela <strong>exclusão do direito à aposentadoria por tempo de contribuição</strong>: os meses contam para os demais benefícios e para a aposentadoria por idade, no valor de um salário mínimo. Quem está no plano de 11% e depois quer aproveitar o período para a aposentadoria por tempo de contribuição precisa complementar a diferença até 20%, com juros. O plano normal (20%) não tem essa limitação e permite contribuir sobre valores maiores, o que pode elevar a média dos seus salários de contribuição. Antes de trocar de plano, compare o seu caso com as regras dos dois artigos: <a href="aposentadoria-por-idade.html">Aposentadoria por idade</a> e <a href="aposentadoria-em-2027.html">Aposentadoria em 2027</a>.</p>
+
+<h2>Erros mais comuns de quem paga por conta própria</h2>
+<ul>
+<li><strong>Usar o código GPS errado:</strong> contribuinte individual e facultativo têm códigos diferentes para o mesmo percentual. Guia com código errado pode não ser reconhecida na contagem do tempo.</li>
+<li><strong>Pagar sobre o mínimo antigo em janeiro:</strong> a guia paga em janeiro de 2027 é da competência de dezembro de 2026 e ainda usa o mínimo antigo, de R$ 1.621,00. O valor novo vale da competência de janeiro em diante, com vencimento em 15 de fevereiro de 2027.</li>
+<li><strong>Achar que o MEI paga GPS:</strong> o MEI recolhe o INSS dentro do DAS; os R$ 87,15 são só a parcela do INSS, e o DAS soma ainda ICMS e/ou ISS conforme a atividade.</li>
+<li><strong>Pagar 5% sem cumprir os requisitos:</strong> o plano de baixa renda é só para quem não tem renda própria, se dedica exclusivamente ao trabalho doméstico na própria casa e está em família de baixa renda inscrita no CadÚnico.</li>
+</ul>
+
+<section class="faq">
+<h2>Perguntas frequentes</h2>
+<h3>O simulador guarda os meus dados?</h3>
+<p>Não. O cálculo é feito no seu navegador, sem enviar nem salvar nenhuma informação. Esta página não pede nome, CPF nem senha — e desconfie de qualquer site que peça a sua senha do gov.br ou do Meu INSS.</p>
+<h3>Posso contribuir sobre um valor entre o mínimo e o teto?</h3>
+<p>Sim, nos planos de 20% e de 11%: o salário de contribuição é escolhido entre o salário mínimo e o teto do INSS. Nos planos de 5% (baixa renda e MEI), a contribuição é sobre o salário mínimo.</p>
+<h3>Onde eu emito a guia com o valor calculado?</h3>
+<p>A GPS pode ser emitida nos canais oficiais da Receita Federal e paga na rede bancária ou por aplicativo do banco. O passo a passo, com os prazos, está no artigo completo sobre a <a href="contribuicao-inss-2027.html">contribuição ao INSS em 2027</a>. Em caso de dúvida sobre o seu caso, use o Meu INSS ou o telefone 135.</p>
+</section>
+
+<aside class="leia-tambem">
+<h2>Leia também</h2>
+<ul>
+<li><a href="contribuicao-inss-2027.html">Contribuição ao INSS em 2027: valores e códigos GPS</a></li>
+<li><a href="salario-minimo-2027-inss.html">Salário mínimo de 2027 e o impacto nos benefícios do INSS</a></li>
+<li><a href="meu-inss-como-usar.html">Meu INSS: como usar o aplicativo sem cair em golpe</a></li>
+</ul>
+</aside>
+</article>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<h4>INSS Sem Segredo</h4>
+<p>Conteúdo informativo sobre Previdência Social<br>em linguagem simples.</p>
+</div>
+<div>
+<h4>Navegação</h4>
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="index.html#artigos">Artigos</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</div>
+<div>
+<h4>Institucional</h4>
+<ul>
+<li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+<li><a href="termos-de-uso.html">Termos de Uso</a></li>
+<li><a href="politica-editorial.html">Política Editorial</a></li>
+<li><a href="contato.html">Fale conosco</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-aviso">
+Conteúdo informativo. Não constitui aconselhamento jurídico individual. Em caso de dúvida sobre o seu benefício, procure os canais oficiais do INSS (Meu INSS ou telefone 135) ou um advogado de sua confiança.
+</div>
+</footer>
+</body>
+</html>
+</body>
+</html>
