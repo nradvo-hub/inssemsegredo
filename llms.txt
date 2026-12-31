@@ -6,6 +6,14 @@
 
 - [Giordhan Nogueira Reis — autor e responsável editorial](https://inssemsegredo.com.br/autor.html): advogado (OAB/BA 26.498), Porto Seguro/BA; pesquisa, escreve e revisa todos os artigos do site a partir de fontes oficiais.
 
+## Temas
+
+- [Aposentadorias](https://inssemsegredo.com.br/tema-aposentadorias.html): Idade, tempo de contribuição, regras de transição e a aposentadoria de quem trabalhou no campo: tudo o que decide quando você pode se aposentar e quanto vai receber, explicado passo a passo e com as fontes oficiais.
+- [Benefícios e perícia](https://inssemsegredo.com.br/tema-beneficios-e-pericia.html): Auxílio por incapacidade, pensão por morte, salário-maternidade, salário-paternidade e salário-família: quem tem direito, quais documentos separar e como se preparar para a perícia e para o pedido.
+- [Assistência social](https://inssemsegredo.com.br/tema-assistencia-social.html): O BPC/LOAS paga um salário mínimo a idosos e pessoas com deficiência de baixa renda, mesmo sem contribuição. Aqui, o que é preciso para ter direito e como pedir.
+- [Dia a dia do segurado](https://inssemsegredo.com.br/tema-dia-a-dia-do-segurado.html): Calendário de pagamentos, prova de vida, Meu INSS, contribuições, documentos e proteção contra golpes: o INSS do dia a dia, sem complicação.
+- [RSS — artigos novos](https://inssemsegredo.com.br/feed.xml): feed com os artigos mais recentes do site.
+
 ## Artigos
 
 - [Atestmed negado: reanálise em 10 dias](https://inssemsegredo.com.br/atestmed-negado-reanalise.html): desde 06/11/2026, o segurado com o auxílio por incapacidade temporária indeferido por parecer técnico na análise documental (Atestmed) pode pedir reanálise da documentação médica em 10 dias da ciência, com novos documentos médicos ou odontológicos e análise por perito diferente (Portaria Conjunta MPS/INSS nº 54/2026, que incluiu o art. 8º-A na Portaria Conjunta nº 13/2026); recorrer direto dentro dos 10 dias importa opção pela via recursal e preclusão da reanálise (art. 9º, § 1º), e o prazo de 30 dias do recurso conta da ciência da decisão da reanálise quando ela é pedida (art. 9º, § 2º); após dois indeferimentos sucessivos por análise documental, os pedidos seguintes vão obrigatoriamente para perícia presencial, admitida a telemedicina (art. 8º); base do benefício: Lei nº 8.213/1991, art. 60, § 11-A, e página de serviço do INSS (qualidade de segurado, incapacidade por mais de 15 dias, carência de 12 contribuições, Atestmed até 90 dias).

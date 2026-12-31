@@ -240,3 +240,16 @@ a:focus-visible, button:focus-visible {
 .ouca-artigo { background: var(--azul); border-radius: 8px; padding: 14px 20px; margin: 20px 0; color: var(--branco); }
 .ouca-artigo strong { display: block; margin-bottom: 8px; color: var(--dourado-claro); }
 .ouca-artigo audio { width: 100%; }
+
+/* Compartilhamento e sumário (plano 31/12/2026) */
+.share-box { margin: 28px 0 8px; padding: 16px 18px; background: var(--cinza-fundo); border: 1px solid var(--cinza-borda); border-radius: 8px; }
+.share-box p { margin: 0 0 10px; font-size: 0.95rem; }
+.share-box a { display: inline-block; margin: 0 8px 6px 0; padding: 8px 14px; border-radius: 6px; background: var(--azul); color: var(--branco); text-decoration: none; font-size: 0.92rem; }
+.share-box a:hover { background: var(--azul-claro); }
+.sumario { margin: 22px 0; padding: 16px 20px; background: #fdf6e0; border: 1px solid var(--dourado); border-radius: 8px; }
+.sumario h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.sumario ul { margin: 0; padding-left: 18px; }
+.sumario li { margin: 5px 0; }
+.recentes { list-style: none; margin: 0 0 8px; padding: 0; }
+.recentes li { padding: 10px 0; border-bottom: 1px solid var(--cinza-borda); }
+.recentes .data { color: #6b7280; font-size: 0.88rem; }
